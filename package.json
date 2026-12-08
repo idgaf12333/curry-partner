@@ -1,0 +1,16 @@
+{
+  "name": "curry-partner-campus-demo",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "嘎哩伴讀｜可在本機展示的校園夥伴交流程式",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/main.js",
+    "test": "node --test",
+    "build:preview": "node tools/build-preview.js",
+    "demo:reset": "node tools/reset-data.js --backup-first"
+  }
+}
